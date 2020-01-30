@@ -1,4 +1,4 @@
-* Sharing a live view (through link or account) is more valuable than static PDF reports 
+* Sharing a live view (through link or account) is more valuable than static PDF reports -- PDFs are generally lower value but a nice selling point
 * Simplify data so it's understandable to a non-data person should be a primary primary focus
 * Without context via trends and comparison (leaderboard), data is near useless. 
 * Comparing collections of videos against each other is key (not just a video vs a collection) 
