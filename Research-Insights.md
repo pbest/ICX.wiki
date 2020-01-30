@@ -7,6 +7,7 @@
 * "Leaderboards" are very valuable from a strategic sales POV.  Consider making that a primary nav option
 * Sharing a live view (through link or account) is more valuable than static PDF reports -- PDFs are generally lower value but a nice selling point
 * "Key Stats" on video performance page are solid, build around that 
+* We need to reconcile the "audience" stats underneath content analytics and what we expect to be under the "audience insights" tab (future state) to avoid confusion
 * Our tool can help bridge the gap between editorial teams and marketing teams 
 * Only a handful of metrics really matter or are understandable
 * Users will have their own definitions of "reach" vs "engagement" metrics, avoid over categorizing metrics into arbitrary/proprierty buckets 
