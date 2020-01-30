@@ -4,6 +4,7 @@
 * Comparing collections of videos against each other is key (not just a video vs a collection) 
 * Avoid over-complicating interface — 'less is more' can be a win-win-win: actually provides more value to customer, helps keep dev effort lower, and can simplify sales cycle/pitch
 * Sharing a live view (through link or account) is more valuable than static PDF reports -- PDFs are generally lower value but a nice selling point
+* "Key Stats" on video performance page are solid, build around that 
 * Our tool can help bridge the gap between editorial teams and marketing teams 
 * Only a handful of metrics really matter or are understandable
 * Users will have their own definitions of "reach" vs "engagement" metrics, avoid over categorizing metrics into arbitrary/proprierty buckets 
