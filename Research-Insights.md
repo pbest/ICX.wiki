@@ -3,6 +3,7 @@
 * Without context via trends and comparison (leaderboard), data is near useless. 
 * Comparing collections of videos against each other is key (not just a video vs a collection) 
 * Avoid over-complicating interface — 'less is more' can be a win-win-win: actually provides more value to customer, helps keep dev effort lower, and can simplify sales cycle/pitch
+* Downloading of individual charts/stats as csv/img/svg could be as valuable or more than PDF (this comes standard w/ many chart libraries)
 * "Leaderboards" are very valuable from a strategic sales POV.  Consider making that a primary nav option
 * Sharing a live view (through link or account) is more valuable than static PDF reports -- PDFs are generally lower value but a nice selling point
 * "Key Stats" on video performance page are solid, build around that 
