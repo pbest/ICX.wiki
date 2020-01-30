@@ -1,4 +1,4 @@
-* Sharing through an account (or view) access is more valuable than static PDF reports 
+* Sharing a live view (through link or account) is more valuable than static PDF reports 
 * Simplify data so it's understandable to a non-data person should be a primary primary focus
 * Without context via trends and comparison (leaderboard), data is near useless. 
 * Comparing collections of videos against each other is key (not just a video vs a collection) 
@@ -6,7 +6,7 @@
 * Our tool can help bridge the gap between editorial teams and marketing teams 
 * Only a handful of metrics really matter or are understandable
 * Users will have their own definitions of "reach" vs "engagement" metrics, avoid over categorizing metrics into arbitrary/proprierty buckets 
-* Prioritize client's branding in logged in navbar, not ICX
+* Prioritize client's branding in logged in navbar, not ICX.  This will help with sales pitch and make it more likely to be shown off in meetings or board rooms
 * Each platform is different.  All metrics require easy-to-consume disaggregation of platforms to be useful 
 * Defining metrics and how they're calculated is key
 * Competitors are very expensive and perhaps bloated
